@@ -10,7 +10,7 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "next": "16.4.6",
+    "next": "16.5.3",
     "pdf-lib": "^1.17.1",
     "puppeteer": "^25.18.1",
     "react": "19.3.1",
@@ -22,6 +22,10 @@
     "baseline-browser-mapping": ">=2.11.0",
     "source-map-js": ">=1.2.2",
     "sharp": ">=0.35.5",
-    "zod": "^4.6.6"
+    "zod": "^4.6.6",
+    "semver": ">=7.8.6"
+  },
+  "allowScripts": {
+    "puppeteer": true
   }
 }
